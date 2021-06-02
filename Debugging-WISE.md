@@ -4,7 +4,7 @@ When running WISE-Docker-Dev, the services (WISE-API, WISE-Client, etc) run insi
 
 # Debugging WISE-API with VSCode
 
-Debugging WISE-API is done with Java Debug Wire Protocol (JDWP) at port 5005. When you start WISE-Docker-Dev, the application will be listening to that port for connections. In this section, we describe how to connect to it using Debugger for VSCode.
+Debugging WISE-API is done with [Java Debug Wire Protocol (JDWP)](https://docs.oracle.com/javase/8/docs/technotes/guides/troubleshoot/introclientissues005.html) at port 5005. When you start WISE-Docker-Dev, the application will be listening to that port for connections. In this section, we describe how to connect to it using Debugger for VSCode.
 
 1. Open the WISE-API project in VSCode.
 2. Create a .vscode/launch.json if you don't have one already, and add a configuration.
