@@ -21,6 +21,7 @@ Debugging WISE-API is done with [Java Debug Wire Protocol (JDWP)](https://docs.o
             "name": "Attach to Remote WISE-API",
             "request": "attach",
             "hostName": "localhost",
+            "projectName": "wise",
             "port": "5005"
         }
         ...
